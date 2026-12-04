@@ -1,0 +1,9 @@
+# /Richmond Marquee by Clay Oven/
+
+Canonical Origin: https://haseeb-demo.github.io/richmond-marquee-by-clay-oven
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/richmond-marquee-by-clay-oven/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/richmond-marquee-by-clay-oven/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/richmond-marquee-by-clay-oven/robots.txt): Crawler rules and permissions.
